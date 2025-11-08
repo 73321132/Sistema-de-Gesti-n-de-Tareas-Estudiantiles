@@ -208,3 +208,4 @@ void menuPrincipal() {
         }
     } while (opcion != 6); // Repite hasta que el usuario elija salir
 }
+AIA
